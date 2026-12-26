@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alex Trunkvalter — Portfolio</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="portfolio-page" id="top">
+      <img class="purple-ribbon" src="./assets/cd764279f30b401a.svg" alt="" />
+
+      <header class="topbar">
+        <nav class="nav" aria-label="Primary navigation">
+          <a class="nav-link active" href="#top">Portfolio</a>
+          <a class="nav-link" href="#about">About me</a>
+          <a class="nav-link" href="#commissions">Commissions</a>
+        </nav>
+        <a class="profile-button" href="#commissions-login" aria-label="Open profile">
+          <img src="./assets/e07766b41e961ebc.svg" alt="" />
+        </a>
+      </header>
+
+      <section class="hero" aria-labelledby="hero-title">
+        <img class="hero-mark" src="./assets/271adc7608818000.svg" alt="" />
+        <h1 id="hero-title">ALEX TRUNKVALTER</h1>
+      </section>
+
+      <aside class="category-rail" aria-label="Portfolio categories">
+        <button class="category current" type="button" data-scroll="#graphic">Graphic design</button>
+        <button class="category" type="button" data-scroll="#ui">UI design</button>
+        <button class="category" type="button" data-scroll="#three-d">3D</button>
+        <button class="category" type="button" data-scroll="#digital">Digital art</button>
+        <button class="category" type="button" data-scroll="#traditional">Traditional art</button>
+      </aside>
+
+      <img class="illustration illustration-one" src="./assets/faaff475533ee312.svg" alt="" />
+      <img class="illustration illustration-two" src="./assets/d639f2e54c4cdb80.svg" alt="" />
+      <img class="illustration illustration-three" src="./assets/35d6d7a0d2678661.svg" alt="" />
+      <img class="purple-tail" src="./assets/60b4617d4dcfc691.svg" alt="" />
+
+      <p class="curve-label graphic-label">Graphic design</p>
+      <p class="curve-label ui-label">ui design</p>
+      <section class="project-grid graphic-grid" id="graphic" aria-label="Graphic design projects"></section>
+
+      <section class="project-grid digital-grid" id="digital" aria-label="Digital art projects"></section>
+
+      <section class="project-grid ui-grid" id="ui" aria-label="UI design projects"></section>
+
+      <h2 class="section-title" id="three-d">3D</h2>
+
+      <section class="project-grid three-grid" aria-label="3D projects"></section>
+
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>
