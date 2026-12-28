@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>New commission — Alex Trunkvalter</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="subpage-active">
+    <main class="subpage form-page">
+      <header class="subnav">
+        <nav><a href="index.html">PORTFOLIO</a><a href="about.html">ABOUT ME</a><a class="current" href="commissions.html">COMMISSIONS</a></nav>
+        <a class="profile-button" href="login-choice.html" aria-label="Open profile"><img src="./assets/e07766b41e961ebc.svg" alt=""></a>
+      </header>
+      <a class="back-link" href="commissions.html">&lt;</a>
+      <form class="commission-form" id="commission-form">
+        <h1>NEW COMMISSION</h1>
+        <div class="form-grid">
+          <section><h2>PROJECT INFORMATION</h2><input name="title" placeholder="PROJECT NAME" required><input name="project_type" placeholder="TYPE"><input name="deadline" placeholder="DEADLINE"><input name="budget" placeholder="BUDGET"></section>
+          <section><h2>FILE REQUIREMENTS</h2><input name="requirements" placeholder="FILE REQUIREMENTS"><input placeholder="DIMENSIONS"></section>
+          <section><h2>YOUR FILES</h2><input placeholder="FILE"><input placeholder="FILE"><input placeholder="FILE"></section>
+          <section><h2>YOUR IDEAS</h2><textarea name="notes" placeholder="YOUR IDEAS"></textarea><textarea placeholder="NOTES"></textarea></section>
+        </div>
+        <button class="pill" type="submit">CREATE COMMISSION</button>
+        <p class="auth-error" aria-live="polite"></p>
+      </form>
+    </main>
+    <script src="./commissions.js"></script>
+  </body>
+</html>

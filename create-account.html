@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create account — Alex Trunkvalter</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="subpage-active">
+    <main class="subpage login-page">
+      <a class="back-link" href="login.html">&lt;</a>
+      <form class="login-card create-card" id="signup-form">
+        <h1>CREATE ACCOUNT</h1>
+        <input name="name" placeholder="name" type="text" required>
+        <input name="email" placeholder="email" type="email" required>
+        <input name="password" placeholder="password" type="password" minlength="8" required>
+        <input name="confirm_password" placeholder="confirm password" type="password" minlength="8" required>
+        <button class="pill" type="submit">CREATE ACCOUNT</button>
+        <p class="auth-error" aria-live="polite"></p>
+      </form>
+    </main>
+    <script src="./auth.js"></script>
+  </body>
+</html>

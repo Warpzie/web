@@ -1,0 +1,107 @@
+[
+  {
+    "id": "project-1",
+    "name": "name",
+    "category": "graphic",
+    "description": "more about this project...",
+    "image": ""
+  },
+  {
+    "id": "project-2",
+    "name": "name",
+    "category": "graphic",
+    "description": "more about this project...",
+    "image": ""
+  },
+  {
+    "id": "project-3",
+    "name": "name",
+    "category": "graphic",
+    "description": "more about this project...",
+    "image": ""
+  },
+  {
+    "id": "project-4",
+    "name": "name",
+    "category": "graphic",
+    "description": "more about this project...",
+    "image": ""
+  },
+  {
+    "id": "project-5",
+    "name": "name",
+    "category": "graphic",
+    "description": "more about this project...",
+    "image": ""
+  },
+  {
+    "id": "project-6",
+    "name": "name",
+    "category": "graphic",
+    "description": "more about this project...",
+    "image": ""
+  },
+  {
+    "id": "project-7",
+    "name": "name",
+    "category": "digital",
+    "description": "more about this project...",
+    "image": ""
+  },
+  {
+    "id": "project-8",
+    "name": "name",
+    "category": "ui",
+    "description": "more about this project...",
+    "image": ""
+  },
+  {
+    "id": "project-9",
+    "name": "name",
+    "category": "ui",
+    "description": "more about this project...",
+    "image": ""
+  },
+  {
+    "id": "project-10",
+    "name": "name",
+    "category": "ui",
+    "description": "more about this project...",
+    "image": ""
+  },
+  {
+    "id": "project-11",
+    "name": "name",
+    "category": "ui",
+    "description": "more about this project...",
+    "image": ""
+  },
+  {
+    "id": "project-12",
+    "name": "name",
+    "category": "3d",
+    "description": "more about this project...",
+    "image": ""
+  },
+  {
+    "id": "project-13",
+    "name": "name",
+    "category": "3d",
+    "description": "more about this project...",
+    "image": ""
+  },
+  {
+    "id": "project-14",
+    "name": "name",
+    "category": "3d",
+    "description": "more about this project...",
+    "image": ""
+  },
+  {
+    "id": "project-15",
+    "name": "name",
+    "category": "3d",
+    "description": "more about this project...",
+    "image": ""
+  }
+]
