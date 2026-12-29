@@ -51,11 +51,3 @@ document.querySelectorAll(".category").forEach((button) => {
   });
 });
 
-fetch("/api/me", { credentials: "same-origin" })
-  .then((response) => response.json())
-  .then(({ user }) => {
-    if (!user) return;
-    const profile = document.querySelector(".topbar .profile-button");
-    if (profile) profile.href = user.role === "admin" ? "admin.html" : "commissions.html";
-  })
-  .catch(() => {});

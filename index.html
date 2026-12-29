@@ -7,23 +7,14 @@
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <main class="portfolio-page" id="top">
+    <main class="page" id="top">
       <img class="purple-ribbon" src="./assets/purple_bg_1.svg" alt="" />
 
-      <header class="topbar">
-        <nav class="nav" aria-label="Primary navigation">
-          <a class="nav-link active" href="#top">Portfolio</a>
-          <a class="nav-link" href="about.html">About me</a>
-          <a class="nav-link" href="commissions.html">Commissions</a>
-        </nav>
-        <a class="profile-button" href="login-choice.html" aria-label="Open profile">
-          <img src="./assets/e07766b41e961ebc.svg" alt="" />
-        </a>
-      </header>
+      <div data-shared-header></div>
 
       <section class="hero" aria-labelledby="hero-title">
-        <img class="hero-mark" src="./assets/271adc7608818000.svg" alt="" />
-        <h1 id="hero-title">ALEX TRUNKVALTER</h1>
+        <img class="hero-mark" src="./assets/title-hero.svg" alt="" />
+        <img class="hero-name" src="./assets/title-name.svg" alt="" />
       </section>
 
       <aside class="category-rail" aria-label="Portfolio categories">
@@ -41,17 +32,22 @@
 
       <p class="curve-label graphic-label">Graphic design</p>
       <p class="curve-label ui-label">ui design</p>
-      <section class="project-grid graphic-grid" id="graphic" aria-label="Graphic design projects"></section>
 
-      <section class="project-grid digital-grid" id="digital" aria-label="Digital art projects"></section>
+      <section class="project-grid graphic-grid" id="graphic" aria-label="Graphic design projects"></section>
 
       <section class="project-grid ui-grid" id="ui" aria-label="UI design projects"></section>
 
       <h2 class="section-title" id="three-d">3D</h2>
 
-      <section class="project-grid three-grid" aria-label="3D projects"></section>
+      <section class="project-grid three-grid" id="three-d" aria-label="3D projects"></section>
 
+      <section class="project-grid digital-grid" id="digital" aria-label="Digital art projects"></section>
+      
+      <section class="project-grid traditional-grid" id="traditional" aria-label="Traditional art projects"></section>
+
+     
     </main>
+    <script src="./header.js"></script>
     <script src="./script.js"></script>
   </body>
 </html>

@@ -18,7 +18,7 @@
 
 html {
   scroll-behavior: smooth;
-  font-size: 0.833333333vw;
+  font-size: 1rem;
 }
 
 body {
@@ -29,10 +29,12 @@ body {
   overflow-x: hidden;
 }
 
-.portfolio-page {
+.page {
+  display:flex;
+  flex-direction: column;
+  padding: 2rem 5% ;
   position: relative;
   width: 100%;
-  max-width: 120rem;
   height: 1058.25rem;
   margin: 0 auto;
   background: var(--light);
@@ -49,43 +51,12 @@ body {
   pointer-events: none;
 }
 
-.topbar {
-  position: absolute;
-  left: 3.333%;
-  top: 4rem;
-  display: flex;
-  width: 93.334%;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.nav {
-  display: flex;
-  align-items: center;
-  gap: 3.5625rem;
-}
-
-.nav-link,
 .category,
 .commission-section a {
   color: var(--type);
   text-decoration: none;
   text-transform: uppercase;
   font-family: inherit;
-}
-
-.nav-link {
-  display: block;
-  width: 14.375rem;
-  font-size: 3rem;
-  line-height: 2.25rem;
-  letter-spacing: -0.01938rem;
-  white-space: nowrap;
-}
-
-.nav-link.active {
-  font-size: 4rem;
-  line-height: 2.25rem;
 }
 
 .profile-button {
@@ -98,65 +69,55 @@ body {
 }
 
 .profile-button img {
-  width: 3.71431rem;
-  height: 3.71431rem;
+  width: 2.5rem;
+  height: 2.5rem;
   display: block;
 }
 
 .hero {
-  position: absolute;
-  left: 18rem;
-  top: 19.375rem;
-  width: 83.915rem;
+
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 1rem;
+  gap: 1.5rem;
+  padding-top: 8rem;
 }
 
 .hero-mark {
-  width: 83.915rem;
-  height: 12.41256rem;
+  width: 75%;
   display: block;
 }
 
-.hero h1 {
-  margin: 0;
-  width: 100%;
-  font-size: 6rem;
-  line-height: 1;
-  letter-spacing: 0;
-  text-align: center;
-  white-space: nowrap;
+.hero-name {
+  width: 45%;
+  display: block;
 }
 
 .category-rail {
   position: fixed;
   z-index: 20;
   right: max(1.5rem, calc((100vw - 120rem) / 2 + 4rem));
-  top: 35.25rem;
-  width: 19.375rem;
+  bottom: 5svh;
   display: flex;
   flex-direction: column;
   align-items: flex-end;
-  gap: 0.5625rem;
+
 }
 
 .category {
-  min-height: 4.5rem;
-  padding: 1rem 0.5rem;
+  min-height: 3rem;
+  padding: 0.5rem 0.5rem;
   border: 0;
-  background: transparent;
-  font-size: 2.5rem;
+  font-size: 1.5rem;
   line-height: 1;
   white-space: nowrap;
   cursor: pointer;
+  background: transparent;
 }
 
 .category.current {
-  padding: 1rem 0.5rem;
-  font-size: 3rem;
-  background: rgba(235, 234, 255, 0.72);
+  padding: 0.5rem 0.5rem;
+  font-size: 2.5rem;
   border-radius: 0;
 }
 
@@ -383,7 +344,6 @@ body.subpage-active {
   overflow-x: hidden;
 }
 
-body.subpage-active > .topbar,
 body.subpage-active > .category-rail {
   display: none !important;
 }
@@ -423,7 +383,9 @@ body.subpage-active > .category-rail {
 }
 
 .subnav .profile-button {
-  display: block;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .back-link {
