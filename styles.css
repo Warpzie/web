@@ -45,12 +45,13 @@ body {
 .purple-ribbon {
   position: absolute;
   left: -7.84375rem;
-  top: 30.8125rem;
+  top: 0;
   width: 137.5625rem;
   height: 403rem;
   pointer-events: none;
 }
 
+/*nav and hero*/
 .category,
 .commission-section a {
   color: var(--type);
@@ -120,7 +121,7 @@ body {
   font-size: 2.5rem;
   border-radius: 0;
 }
-
+/*will be 3d*/
 .illustration {
   position: absolute;
   z-index: 2;
@@ -149,7 +150,7 @@ body {
   height: 56.62831rem;
   transform: rotate(180deg) scaleY(-1);
 }
-
+/*bg ribbon*/
 .purple-tail {
   position: absolute;
   left: -21.25rem;
@@ -158,7 +159,7 @@ body {
   height: 374.65625rem;
   pointer-events: none;
 }
-
+/*labels*/
 .curve-label {
   position: absolute;
   z-index: 6;
@@ -185,51 +186,37 @@ body {
   transform: rotate(-90deg);
   transform-origin: left bottom;
 }
-
+/*grid*/
 .project-grid {
   position: absolute;
+  margin: 10svw 0;
+  width: 100svw;
+  top: 100svh;
   z-index: 5;
   display: grid;
-  grid-template-columns: repeat(2, 46.875rem);
-  gap: 6.75rem;
+  gap: 10svw;
+  grid-template-columns: repeat(2, 40svw);
+}
+.project-grid.ui-grid{
+  top: 650svh;
 }
 
-.graphic-grid {
-  left: 9.75rem;
-  top: 164.9375rem;
-  grid-template-rows: repeat(3, 61.6875rem);
+.project-grid.three-grid{
+  top: 1150svh;
 }
 
-.graphic-grid .project-card:first-child,
-.graphic-grid .project-card:nth-child(2) {
-  position: relative;
+.project-grid.digital-grid{
+  top: 1150svh;
 }
-
-.digital-grid {
-  left: 9.75rem;
-  top: 97.0625rem;
-  grid-template-columns: 46.875rem;
-  gap: 0;
+.project-grid.traditional-grid{
+  top: 1150svh;
 }
-
-
-.ui-grid {
-  left: 8.125rem;
-  top: 447.875rem;
-  grid-template-rows: repeat(2, 61.6875rem);
-}
-
-.three-grid {
-  left: 8.125rem;
-  top: 674.1875rem;
-  grid-template-rows: repeat(2, 61.6875rem);
-}
-
 .project-card {
-  width: 46.875rem;
+  width: 100%;
+  height: 60svh;
   display: flex;
   flex-direction: column;
-  gap: 2.4375rem;
+  gap: 2rem;
   color: var(--type);
   text-decoration: none;
   cursor: pointer;
@@ -240,19 +227,11 @@ body {
 }
 
 .project-image {
-  width: 46.875rem;
-  height: 55.4375rem;
+  width: 100%;
+  height: 100%;
   border-radius: 2rem;
   background: var(--mint);
   transition: filter 180ms ease, transform 180ms ease;
-}
-
-.project-card:nth-child(3n + 2) .project-image {
-  background: #73bbb7;
-}
-
-.project-card:nth-child(4n) .project-image {
-  background: #55aaa6;
 }
 
 .project-card:hover .project-image {
@@ -260,8 +239,8 @@ body {
   transform: translateY(-0.25rem);
 }
 
-.project-meta {
-  height: 3.8125rem;
+.project-desc {
+  height: 4rem;
   display: flex;
   align-items: flex-end;
   justify-content: space-between;
@@ -270,12 +249,12 @@ body {
 }
 
 .project-name {
-  font-size: 3rem;
+  font-size: 2.5rem;
   line-height: 1;
 }
 
 .project-more {
-  font-size: 2.5rem;
+  font-size: 1.25rem;
   line-height: 1;
   text-transform: none;
 }

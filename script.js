@@ -5,7 +5,7 @@ function makeCard(project) {
   card.setAttribute("aria-label", `${project.name} project`);
   card.innerHTML = `
     <div class="project-image" aria-hidden="true"></div>
-    <div class="project-meta">
+    <div class="project-desc">
       <span class="project-name">${project.name}</span>
       <span class="project-more">more about this project...</span>
     </div>
